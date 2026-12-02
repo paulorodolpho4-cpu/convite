@@ -9,11 +9,11 @@
   <link rel="icon" href="assets/img/monograma.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&family=Great+Vibes&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/estilo.css?v=202612021633">
-  <script src="assets/config.js?v=202612021633"></script>
-  <script src="assets/comum.js?v=202612021633"></script>
-  <script src="assets/album.js?v=202612021633"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&family=Mrs+Saint+Delafield&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/estilo.css?v=202612021642">
+  <script src="assets/config.js?v=202612021642"></script>
+  <script src="assets/comum.js?v=202612021642"></script>
+  <script src="assets/album.js?v=202612021642"></script>
   <style>
     .mold { padding: 4px 22px 60px; }
     .mold .texto { font-size: 20px; line-height: 1.4; text-align: center; margin: 0 4px 20px; }
@@ -81,7 +81,7 @@
   const monoEscuro = carregar('assets/img/monograma.png');
   const fontes = Promise.all([
     document.fonts.load('120px "Mrs Saint Delafield"'),
-    document.fonts.load('110px "Great Vibes"'),
+    document.fonts.load('120px "Allura"'),
     document.fonts.load('500 30px "Jost"'),
     document.fonts.load('italic 40px "Cormorant Garamond"'),
     document.fonts.load('500 38px "Cormorant Garamond"')
@@ -120,7 +120,7 @@
 
   async function desenhar() {
     await fontes;
-    const nomes = 'mylli & rodolpho';
+    const nomes = 'Mylli & Rodolpho';
     const data = '17.12.2026';
     g.clearRect(0, 0, W, H);
     g.textAlign = 'center';
@@ -151,10 +151,10 @@
 
     // Monograma redondo MR + nomes com arabescos + data
     g.drawImage(await monoClaro, W / 2 - 70, H - 560, 140, 140);
-    g.font = '112px "Great Vibes"';
+    g.font = '104px "Allura"';
     g.fillText(nomes, W / 2, H - 300);
     const larg = g.measureText(nomes).width;
-    g.lineWidth = 2;
+    g.lineWidth = 1.5;
     const yL = H - 330, ini = 120;
     linha(ini, yL, W / 2 - larg / 2 - 24, yL);
     linha(W / 2 + larg / 2 + 24, yL, W - ini, yL);
